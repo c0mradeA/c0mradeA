@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hey there! 
 
-<!--
-**c0mradeA/c0mradeA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Grade 10 student and tech tinkerer based in Nepal.
 
-Here are some ideas to get you started:
+I like figuring out how things work—whether that's tweaking my Linux setup, digging into SQL and networking, or building small DIY projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My daily driver is Fedora Linux (GNOME). Most of my time goes into Computer Science, experimenting with scripts, and optimizing terminal workflows.
+
+### Focus:
+* Linux customization & terminal troubleshooting
+* SQL, RDBMS, & networking fundamentals
+* Scripting & lightweight tooling
+
+### Fun Facts:
+* I'd rather fix something from the terminal than use a bloated off-the-shelf tool
+* Always down to tweak configs and squeeze better performance out of hardware
